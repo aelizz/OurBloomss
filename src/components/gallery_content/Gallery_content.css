@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&family=Outfit&display=swap');
+
+.gallery-chart{
+    display:grid;
+    grid-template-columns: auto auto auto;
+    gap:20px;
+}
+
+.gallery-chart img{
+    width:320px;
+    height:318px;
+    border-radius: 30px;
+}
+
+.caption2 {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 18px;
+  line-height: 140%;
+  letter-spacing: 0%;
+}
+
+.heading4 {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 140%;
+  letter-spacing: -2.5%;
+}

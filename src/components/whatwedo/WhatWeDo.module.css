@@ -1,0 +1,21 @@
+.what-we-do{
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  gap:40px;
+  padding:40px 100px;
+}
+
+.Image1{
+  width:145.14px;
+  height:140.39px;
+}
+.Image2{
+  width:145.14px;
+  height:140.39px;
+}
+.Image3{
+  width:145.14px;
+  height:140.39px;
+}

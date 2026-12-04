@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&family=Outfit&display=swap');
+
+.author-flower {
+    width: 446.01px;
+    height: 500px;
+    border-radius: 30px;
+}
+
+.auth_img{
+    display:flex;
+    justify-content: center;
+    gap:20px;
+}
+.three-up {
+    display: flex;
+    gap: 20px;
+    padding: 40px, 0px, 50px, 75px;
+    align-items: center;
+    justify-content: center;
+}
+
+.three-up img{
+    width: 335px;
+    height:400px;
+    border-radius: 30px;
+}
+
+.breaker{
+    width: 1047px;
+    height:400px;
+    border-radius: 30px;
+}
+
+.footer_img{
+    width: 1120px;
+    height:582px;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+}
+
+.page_set{
+    display:flex;
+    flex-direction:column;
+    gap:20px 20px;
+    width:100%;
+    align-items: start;
+}
+
+.caption1 {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 140%;
+  letter-spacing: 2%;
+}
+.caption2 {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 18px;
+  line-height: 140%;
+  letter-spacing: 0%;
+}
+
+.heading4 {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 140%;
+  letter-spacing: -2.5%;
+}
+
+.heading2 {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 40px;
+  line-height: 110%;
+  letter-spacing: -2.5%;
+}
+
+.paragraph2 {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 140%;
+  letter-spacing: -1%;
+}

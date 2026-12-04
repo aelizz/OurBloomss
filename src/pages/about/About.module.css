@@ -1,0 +1,62 @@
+.body{
+    display: flex;
+    padding-left: 30px;
+    padding-right: 30px;
+    flex-direction: column;
+    overflow-x: hidden;
+}
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.caption {
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 140%;
+    letter-spacing: 2%;
+    color: #575757;
+    font-style: normal;
+}
+
+.heading2 {
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 60px;
+    line-height: 110%;
+    letter-spacing: -2.5%;
+    text-align: center;
+    width: 1180px;
+    margin-top: 12px;
+}
+
+.heading1 {
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 140%;
+    letter-spacing: -2%;
+}
+
+.outerDiv{
+    display:flex;
+    justify-content: space-around;
+    width:100%;
+    gap:10px;  
+    margin-top:60px;
+}
+
+.textOrganizer{
+    display:flex;
+    flex-direction: column;
+    gap:12px;
+    width:40%;
+    margin-top:15px;
+    margin-bottom: 15px;
+}
+

@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&family=Outfit&display=swap');
+
+.heading1 {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 50px;
+  line-height: 140%;
+  letter-spacing: -2%;
+}
+
+.paragraph1 {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: -2.5%;
+}
+
+.services_sections{
+    display:flex;
+    gap:20px;
+    flex-direction: column;
+    width:100%;
+    margin-left:10px;
+}
+
+.services_sections img{
+    width:488.11px;
+    height:421px;
+    border-radius: 30px;
+}
+
+.otherDiv{
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+    flex-direction: row;
+}

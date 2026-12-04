@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:ital,wght@0,300..900;1,300..900&family=Hanuman:wght@100..900&family=Outfit:wght@100..900&display=swap');
+
+.right{
+    display:flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.form {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.text {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.text a {
+    color: rgb(101, 101, 255);
+    font-size: 15px;
+
+}
+
+.paragraph1 {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+  text-decoration: none;
+  color: black;
+  line-height: 140%;
+  letter-spacing: -2.5%;
+}
+
+.heading1{
+    margin-bottom: 5px;
+}
+
+.rows {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    gap: 20px;
+    width: 604px;
+}
+
+.form input {
+    width: 585px;
+    height: 40px;
+    padding: 10px;
+    border-radius: 10px;
+    border-color: #575757;
+    border: 0.5px solid;
+}
+
+.form input::placeholder {
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 14px;
+    line-height: 140%;
+    letter-spacing: 2%;
+    color: #575757;
+}
+
+.form input[type="submit"] {
+    background-color: #FFC800;
+    padding: 8px 9px 8px 9px;
+    border: none;
+    border-radius: 4px;
+    font-family: "Hanuman", serif;
+    font-weight: 400;
+    font-size: 16px;
+    font-style: normal;
+    width: 40%;
+}
+
+.form input[type="submit"]:hover {
+    background-color: #e9b90a;
+}
+
+.terms {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top:20px;
+}
+
+.terms input {
+    width: 16px;
+    height: 16px;
+}
+
+.terms label {
+    font-family: "Outfit", sans-serif;
+    font-size: 14px;
+}
