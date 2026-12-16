@@ -72,7 +72,7 @@
     color: #575757;
 }
 
-.form input[type="submit"] {
+button {
     background-color: #FFC800;
     padding: 8px 9px 8px 9px;
     border: none;
@@ -85,7 +85,7 @@
     margin-top:20px;
 }
 
-.form input[type="submit"]:hover {
+button:hover{
     background-color: #e9b90a;
 }
 

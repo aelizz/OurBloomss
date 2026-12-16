@@ -5,7 +5,9 @@ import styles from './ForgotPass.module.css'
 import PassForm from '../../components/passform/PassForm'
 import img from '../../assets/left_img/Image 01.png'
 
+
 function ForgotPass() {
+
     return (
         <div className={styles.body}>
             <ToggleProvider>
